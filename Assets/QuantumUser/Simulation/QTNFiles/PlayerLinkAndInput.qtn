@@ -1,0 +1,23 @@
+component PlayerLink{
+    PlayerRef Player;
+}
+
+input {
+    FPVector2 Direction;
+    FPVector2 MousePostion;
+    FP LookAngle;
+    button Fire;
+    button Pickup;
+}
+
+event PlayerSpawned
+{
+    EntityRef Player;
+    PlayerLink PlayerLink;
+}
+
+event AmmoChanged
+{
+    EntityRef Entity;
+    Byte NewAmmo;
+}

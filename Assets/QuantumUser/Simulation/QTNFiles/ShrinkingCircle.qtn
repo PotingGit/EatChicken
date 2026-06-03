@@ -1,0 +1,68 @@
+// ===== 第一部分：定義每個狀態「長什麼樣子」 (維持 Struct) =====
+
+// 初始狀態：遊戲開始時用，只需要知道圓圈一開始多大
+struct InitialState 
+{ 
+    FP InitialRadius;   // 初始半徑，例如 200
+}
+
+// 預告狀態：縮圈前先告訴玩家「等等會縮到哪裡」
+struct PreShrinkState 
+{ 
+    FP TargetRadius;    // 目標半徑，例如 160（縮完後的大小）
+}
+
+// 縮圈狀態：正在縮小中，需要計時來控制縮的速度
+struct ShrinkState 
+{
+    FP ShrinkingCircleTime;
+}
+
+// 冷卻狀態：縮完後暫停一下，讓玩家喘口氣
+struct CooldownState 
+{
+
+}
+
+
+// ===== 第二部分：把四個狀態包成一個 Union =====
+// 修正：將內部變數名稱改為小寫開頭，避免與 Struct 型態名完全同名衝突
+
+union CircleStateUnion 
+{
+    InitialState InitialState;      // 選項1
+    PreShrinkState PreShrinkState;   // 選項2
+    ShrinkState ShrinkState;       // 選項3
+    CooldownState CooldownState;    // 選項4
+}
+
+
+
+component ShrinkingCircleState 
+{
+    FP TimeToNextState;             // 倒數計時，時間到就切換下一個狀態
+    CircleStateUnion CircleStateUnion;  // 這格是哪種狀態
+}
+
+
+// ===== 第四部分：整個遊戲「唯一一個」縮圈的即時資料 =====
+// 修正：移除不合法的 singleton 關鍵字，直接用 component。
+// 提示：在 C# 邏輯中，我們只會建立一個帶有此組件的 Entity，或用 Unsafe Singleton 方式存取。
+
+singleton component ShrinkingCircle
+ {
+    AssetRef<ShrinkingCircleConfig> ShrinkingCircleConfig; // 指向設定檔
+    ShrinkingCircleState CurrentState;  // 現在處於哪個狀態
+    FP CurrentTimeToNextState;     // 目前狀態還剩幾秒會切換
+    FP CurrentRadius;       // 圓圈現在實際的半徑
+    FP TargetRadius;        // 圓圈要縮到的目標半徑
+    FP InitialRadiusOfState; // // 雖然是縮圈但是還是要計入 做lerp Intial -> Current -> Target
+    byte CurrentStateIndex; // 現在跑到設定檔陣列的第幾格
+    FPVector2 Position;//範圍外個要扣血
+}
+
+//需要被接過驗證
+synced event ShrinkingCircleChangedState
+{
+
+}

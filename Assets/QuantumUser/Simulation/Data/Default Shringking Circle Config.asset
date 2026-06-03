@@ -1,0 +1,166 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b8e56c73fb502a4faa5e22ff44916b6, type: 3}
+  m_Name: Default Shringking Circle Config
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Simulation/Data/Default Shringking Circle Config
+    Guid:
+      Value: 401577721754431759
+  States:
+  - TimeToNextState:
+      RawValue: 655360
+    CircleStateUnion:
+      _field_used_: INITIALSTATE
+      InitialState:
+        InitialRadius:
+          RawValue: 13107200
+      PreShrinkState:
+        TargetRadius:
+          RawValue: 0
+      ShrinkState:
+        ShrinkingCircleTime:
+          RawValue: 0
+      CooldownState:
+        _empty_prototype_dummy_field_: 0
+  - TimeToNextState:
+      RawValue: 655360
+    CircleStateUnion:
+      _field_used_: PRESHRINKSTATE
+      InitialState:
+        InitialRadius:
+          RawValue: 0
+      PreShrinkState:
+        TargetRadius:
+          RawValue: 10485760
+      ShrinkState:
+        ShrinkingCircleTime:
+          RawValue: 0
+      CooldownState:
+        _empty_prototype_dummy_field_: 0
+  - TimeToNextState:
+      RawValue: 655360
+    CircleStateUnion:
+      _field_used_: SHRINKSTATE
+      InitialState:
+        InitialRadius:
+          RawValue: 0
+      PreShrinkState:
+        TargetRadius:
+          RawValue: 0
+      ShrinkState:
+        ShrinkingCircleTime:
+          RawValue: 655360
+      CooldownState:
+        _empty_prototype_dummy_field_: 0
+  - TimeToNextState:
+      RawValue: 655360
+    CircleStateUnion:
+      _field_used_: COOLDOWNSTATE
+      InitialState:
+        InitialRadius:
+          RawValue: 0
+      PreShrinkState:
+        TargetRadius:
+          RawValue: 0
+      ShrinkState:
+        ShrinkingCircleTime:
+          RawValue: 0
+      CooldownState:
+        _empty_prototype_dummy_field_: 0
+  - TimeToNextState:
+      RawValue: 655360
+    CircleStateUnion:
+      _field_used_: PRESHRINKSTATE
+      InitialState:
+        InitialRadius:
+          RawValue: 0
+      PreShrinkState:
+        TargetRadius:
+          RawValue: 6553600
+      ShrinkState:
+        ShrinkingCircleTime:
+          RawValue: 0
+      CooldownState:
+        _empty_prototype_dummy_field_: 0
+  - TimeToNextState:
+      RawValue: 655360
+    CircleStateUnion:
+      _field_used_: SHRINKSTATE
+      InitialState:
+        InitialRadius:
+          RawValue: 0
+      PreShrinkState:
+        TargetRadius:
+          RawValue: 0
+      ShrinkState:
+        ShrinkingCircleTime:
+          RawValue: 0
+      CooldownState:
+        _empty_prototype_dummy_field_: 0
+  - TimeToNextState:
+      RawValue: 655360
+    CircleStateUnion:
+      _field_used_: COOLDOWNSTATE
+      InitialState:
+        InitialRadius:
+          RawValue: 0
+      PreShrinkState:
+        TargetRadius:
+          RawValue: 0
+      ShrinkState:
+        ShrinkingCircleTime:
+          RawValue: 0
+      CooldownState:
+        _empty_prototype_dummy_field_: 0
+  - TimeToNextState:
+      RawValue: 655360
+    CircleStateUnion:
+      _field_used_: PRESHRINKSTATE
+      InitialState:
+        InitialRadius:
+          RawValue: 0
+      PreShrinkState:
+        TargetRadius:
+          RawValue: 3932160
+      ShrinkState:
+        ShrinkingCircleTime:
+          RawValue: 0
+      CooldownState:
+        _empty_prototype_dummy_field_: 0
+  - TimeToNextState:
+      RawValue: 655360
+    CircleStateUnion:
+      _field_used_: SHRINKSTATE
+      InitialState:
+        InitialRadius:
+          RawValue: 0
+      PreShrinkState:
+        TargetRadius:
+          RawValue: 0
+      ShrinkState:
+        ShrinkingCircleTime:
+          RawValue: 0
+      CooldownState:
+        _empty_prototype_dummy_field_: 0
+  DamageDealingPerSecond:
+    RawValue: 1310720
+  MinimumBounds:
+    X:
+      RawValue: -1310720
+    Y:
+      RawValue: -1310720
+  MaximumBounds:
+    X:
+      RawValue: 1310720
+    Y:
+      RawValue: 1310720

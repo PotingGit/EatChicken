@@ -1,0 +1,34 @@
+component Weapon
+{
+    byte Ammo;
+    FP CooldownTime; // 只存一個「指向」
+    AssetRef<WeaponBase> WeaponData; // 每個玩家各自的冷卻計時
+}
+
+component Bullet
+{
+    EntityRef Owner;
+    FP Damage;
+    FP Time;
+    FP Speed;
+    FP HeightOffset;
+    FPVector2 Direction;
+}
+
+enum WeaponType
+{
+    AK,
+    Pistol,
+    Revolver,
+    Shotgun,
+    SMG,
+    Sniper
+}
+
+event WeaponChanged
+{
+    EntityRef Entity;
+    WeaponType WeaponType;
+}
+
+signal CreateBullet(EntityRef owner, FiringWeapon weaponData);

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0eae3fdc7be1ff649b1e88345bef6d89, type: 3}
+  m_Name: DefaultBulletData
+  m_EditorClassIdentifier: 
+  Identifier:
+    Path: QuantumUser/Simulation/Data/DefaultBulletData
+    Guid:
+      Value: 464384901042080119
+  Duration:
+    RawValue: 196608
+  Bullet: {fileID: 3097001405596171208, guid: f3b541c93a042b5479dd3febddf0ac85, type: 3}
+  Damage:
+    RawValue: 1310720
+  Speed:
+    RawValue: 2621440

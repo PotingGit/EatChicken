@@ -1,0 +1,7 @@
+component CircleRange {
+    FP Radius;
+}
+
+component BoxRange {
+    FPVector2 Extents;
+}

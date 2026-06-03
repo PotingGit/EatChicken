@@ -1,0 +1,12 @@
+enum PushBodyType {
+    Static,   // 不動，但會推 Dynamic（玩家）
+    Dynamic,  // 可被推動，質量決定距離（箱子）
+    Ghost     // 完全穿透，不參與推擠
+}
+
+component PushBody {
+    PushBodyType Type;
+    FP Mass;
+    FPVector2 Velocity;
+    FP Drag;
+}
